@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tugas CV</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <h2 class="logo">Charles</h2>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button id="menuBtn">☰</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1 class="reveal">Charles</h1>
+    <p class="reveal">Full-Stack Developer</p>
+  </header>
+
+  <main class="container">
+
+    <section id="about" class="section reveal">
+      <h2>About Me</h2>
+      <p>Hanya membuat tugas dari pak Ivan.</p>
+    </section>
+
+    <section id="links" class="section reveal">
+      <h2>Links</h2>
+
+      <div class="direct">
+        <a href="https://itch.io/profile" target="_blank" class="direct-btn itch">
+          itch.io
+        </a>
+
+        <a href="https://github.com" target="_blank" class="direct-btn github">
+          GitHub
+        </a>
+
+        <a href="https://instagram.com" target="_blank" class="direct-btn instagram">
+          Instagram
+        </a>
+
+        <a href="https://linkedin.com" target="_blank" class="direct-btn linkedin">
+          LinkedIn
+        </a>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2 class="reveal">Skills</h2>
+
+      <div class="skill reveal">
+        <span>HTML</span>
+        <div class="bar"><div data-level="30"></div></div>
+      </div>
+
+      <div class="skill reveal">
+        <span>CSS</span>
+        <div class="bar"><div data-level="20"></div></div>
+      </div>
+
+      <div class="skill reveal">
+        <span>JavaScript</span>
+        <div class="bar"><div data-level="45"></div></div>
+      </div>
+
+      <div class="skill reveal">
+        <span>C#</span>
+        <div class="bar"><div data-level="60"></div></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2 class="reveal">Experience</h2>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <span>July 2024-June 2025</span>
+          <h3>English Teacher</h3>
+          <p>Teaching at IEC Malaka</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <h2 class="reveal">Education</h2>
+
+      <div class="education-grid">
+
+        <div class="education-card reveal">
+          <h3>SMA Sutomo 1 Medan</h3>
+          <span>2022 – 2025</span>
+          <p>Hanya Anak SMA</p>
+        </div>
+
+        <div class="education-card reveal">
+          <h3>Universitas Sumatera Utara</h3>
+          <span>2025 – 2029</span>
+          <p>Hanya Anak Kuliah</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="reveal">Projects</h2>
+
+      <!-- <div class="filters reveal">
+        <button data-filter="all" class="active">All</button>
+        <button data-filter="Game">Game</button>
+        <button data-filter="Web">Website</button>
+      </div> -->
+
+      <div class="projects-grid">
+
+        <div class="project reveal" data-type="Game">
+          <div class="carousel">
+            <div class="carousel-track">
+              <img src="game2.jpg">
+              <img src="images/project2.jpg">
+            </div>
+            <button class="carousel-btn prev">‹</button>
+            <button class="carousel-btn next">›</button>
+          </div>
+          <h3>Game</h3>
+        </div>
+
+        <div class="project reveal" data-type="Web">
+          <img src="images/project4.jpg">
+          <h3>Website</h3>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <h2>Contact</h2>
+      <p>Email: charles.leethio@email.com</p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Charles</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
